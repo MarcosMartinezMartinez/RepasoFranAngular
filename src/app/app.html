@@ -1,0 +1,11 @@
+<router-outlet>
+<h1>Alumno de la semana</h1>
+<h2>Alumno del mes es: {{alumnoMes}}</h2>
+
+@for (alumno of alumnos; track alumno.nombre) {
+  <app-alum-com [alumno] = "alumno" (evento)="obtenerAlumnoVotado($event)" )></app-alum-com>
+}
+
+  <br>
+  <input type="text" name="" id="" [(ngModel)]="TextoRamdom">{{TextoRamdom}}
+</router-outlet>
